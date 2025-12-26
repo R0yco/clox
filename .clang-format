@@ -1,0 +1,31 @@
+---
+# Language targeting C and C++
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Indentation and Spacing
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Brace Wrapping (The "Sane" way)
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterControlStatement: false
+  AfterEnum: false
+  AfterStruct: false
+  BeforeElse: false
+
+# Alignment
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+PointerAlignment: Right
+
+# Modern C Cleanup
+SortIncludes: true
+IncludeBlocks: Regroup
+MaxEmptyLinesToKeep: 1
+---

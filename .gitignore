@@ -1,0 +1,40 @@
+# --- Compiled Binaries & Objects ---
+*.o
+*.out
+*.app
+bin/
+# This hides your actual executable (replace 'my_app' with your project name if specific)
+my_app
+
+# --- CMake & Build Artifacts ---
+# We always ignore the build directory entirely
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# --- VS Code & IDEs ---
+.vscode/*
+# Exception: keep launch.json and tasks.json if you want to share them with a team
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# --- System & OS Bloat ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# --- Debug & Analysis ---
+*.dSYM/
+gmon.out
+core
+
+# --- Language Server Cache ---
+.cache/
+.clangd/
